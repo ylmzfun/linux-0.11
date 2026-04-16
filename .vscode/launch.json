@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/ylmzfun/Public/train/ccr/cc/item/linux-0.11/init",
+      "program": "/Users/ylmzfun/Public/train/ccr/cc/item/linux-0.11/init/build/Debug/outDebug"
+    }
+  ]
+}
